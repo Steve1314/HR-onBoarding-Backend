@@ -1,0 +1,15 @@
+{
+  "name": "onboarding-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mongoose": "^9.6.2",
+    "nodemailer": "^6.10.1"
+  }
+}
